@@ -1,6 +1,6 @@
 # Network Engineering Portfolio
 
-A curated collection of practical networking projects, labs, configurations and validation evidence by **Abdessamad Amellah**.
+A curated collection of practical networking projects, labs and validation evidence by **Abdessamad Amellah**.
 
 Focus areas: enterprise networking, WAN technologies, routing and switching, network security, MPLS VPNs and network monitoring.
 
@@ -11,10 +11,6 @@ Focus areas: enterprise networking, WAN technologies, routing and switching, net
 A simulated service-provider network connecting two isolated enterprise customers across Tangier, Casablanca and Rabat.
 
 **Technologies:** OSPF, MPLS, LDP, MP-BGP VPNv4, VRF, SNMPv2c, Zabbix, GNS3 and Cisco IOS.
-
-<sub>Topology preview</sub>
-
-![MPLS L3VPN topology](MPLS-L3VPN-Multi-Site/topology/mpls-l3vpn-topology.png)
 
 ### 2. [Secure Banking Network Infrastructure](Secure-Banking-Network/README.md)
 
@@ -27,25 +23,29 @@ A Cisco Packet Tracer simulation of a multi-site banking network with branch seg
 ```text
 .
 ├── README.md
+├── COPYRIGHT.md
+├── SECURITY.md
 ├── MPLS-L3VPN-Multi-Site/
 │   ├── README.md
 │   ├── topology/
 │   ├── configurations/
 │   ├── screenshots/
 │   └── documentation/
-├── Secure-Banking-Network/
-│   └── README.md
-├── 03_Topology/
-├── 04_Screenshots/
-├── 05_Configurations/
-└── 06_Test_Results/
+└── Secure-Banking-Network/
+    ├── README.md
+    ├── topology/
+    ├── screenshots/
+    ├── configurations/
+    └── test-results/
 ```
 
-The numbered folders at the root contain supporting material for the Secure Banking project and are retained to preserve existing paths. They can be moved into its project folder during a separate cleanup.
+Each project has its own documentation and supporting material. Only selected, reviewed evidence is published; full editable simulator files and unreviewed device configurations are intentionally not included in this public portfolio.
 
-## Engineering approach
+## Intellectual property and reuse
 
-Each project documents its objective, topology, addressing, design choices, implementation, validation evidence and known limitations.
+Original project materials are © 2026 Abdessamad Amellah. All rights reserved. No reuse license is granted unless explicitly stated. See [COPYRIGHT.md](COPYRIGHT.md) for the usage notice.
+
+GitHub is a public showcase, not copy protection. Please do not reuse or claim authorship of the original diagrams, documentation, screenshots or project work.
 
 ## Security
 
