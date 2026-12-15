@@ -1,0 +1,29 @@
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary exports and logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.pcap
+*.pcapng
+
+# Local secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
